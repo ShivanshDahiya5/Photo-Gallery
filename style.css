@@ -79,3 +79,9 @@ body {
     max-height: 80vh;
     border: 3px solid #fff;
 }
+
+.close-btn {
+    position: absolute;
+    top: 20px; right: 30px;
+    color: white; font-size: 40px; cursor: pointer;
+}
