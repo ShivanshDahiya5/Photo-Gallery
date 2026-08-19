@@ -29,3 +29,7 @@ body {
     transition: 0.3s;
     border-radius: 5px;
 }
+.filter-btn.active, .filter-btn:hover {
+    background: #333;
+    color: #fff;
+}
