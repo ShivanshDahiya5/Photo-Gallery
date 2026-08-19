@@ -85,3 +85,10 @@ body {
     top: 20px; right: 30px;
     color: white; font-size: 40px; cursor: pointer;
 }
+
+nav-btn {
+    position: absolute;
+    background: none; border: none;
+    color: white; font-size: 50px;
+    cursor: pointer; padding: 20px;
+}
