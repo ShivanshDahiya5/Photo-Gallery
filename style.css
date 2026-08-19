@@ -92,3 +92,5 @@ nav-btn {
     color: white; font-size: 50px;
     cursor: pointer; padding: 20px;
 }
+
+.prev-btn { left: 10px; }
