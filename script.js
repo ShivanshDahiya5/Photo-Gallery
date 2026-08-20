@@ -39,3 +39,8 @@ const galleryItems = document.querySelectorAll('.gallery-item');
     galleryItems.forEach((item, index) => {
         item.addEventListener('click', () => {
             visibleImages = Array.from(galleryItems).filter(i => i.style.display !== 'none');
+            currentIndex = visibleImages.indexOf(item);
+            updateLightbox();
+            lightbox.style.display = 'flex';
+        });
+    });
