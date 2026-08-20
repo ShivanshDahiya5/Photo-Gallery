@@ -21,3 +21,9 @@ const galleryItems = document.querySelectorAll('.gallery-item');
              galleryItems.forEach(item => {
                 if (filter === 'all' || item.classList.contains(filter)) {
                     item.style.display = 'block';
+                    } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
