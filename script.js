@@ -8,3 +8,8 @@ const galleryItems = document.querySelectorAll('.gallery-item');
 
     let currentIndex = 0;
     let visibleImages = [];
+
+    // --- Filtering Logic ---
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Update active button
