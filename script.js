@@ -13,3 +13,7 @@ const galleryItems = document.querySelectorAll('.gallery-item');
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             // Update active button
+            document.querySelector('.filter-btn.active').classList.remove('active');
+            btn.classList.add('active');
+
+            const filter = btn.getAttribute('data-filter');
