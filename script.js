@@ -32,3 +32,6 @@ const galleryItems = document.querySelectorAll('.gallery-item');
     function updateLightbox() {
         // Get currently visible images based on filter
         visibleImages = Array.from(galleryItems).filter(item => item.style.display !== 'none');
+        const imgSrc = visibleImages[currentIndex].querySelector('img').src;
+        lightboxImg.src = imgSrc;
+    }
