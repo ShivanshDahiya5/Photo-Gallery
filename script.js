@@ -57,3 +57,7 @@ prevBtn.addEventListener('click', (e) => {
     currentIndex = (currentIndex - 1 + visibleImages.length) % visibleImages.length;
     updateLightbox();
 });
+
+// Close Lightbox
+closeBtn.addEventListener('click', () => lightbox.style.display = 'none');
+lightbox.addEventListener('click', () => lightbox.style.display = 'none');
