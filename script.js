@@ -48,3 +48,6 @@ const galleryItems = document.querySelectorAll('.gallery-item');
     // Navigation
     nextBtn.addEventListener('click', (e) => {
         e.stopPropagation()
+        currentIndex = (currentIndex + 1) % visibleImages.length;
+        updateLightbox();
+    });
