@@ -51,3 +51,9 @@ const galleryItems = document.querySelectorAll('.gallery-item');
         currentIndex = (currentIndex + 1) % visibleImages.length;
         updateLightbox();
     });
+
+    prevBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        currentIndex = (currentIndex - 1 + visibleImages.length) % visibleImages.length;
+        updateLightbox();
+    });
