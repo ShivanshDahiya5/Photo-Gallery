@@ -35,3 +35,7 @@ const galleryItems = document.querySelectorAll('.gallery-item');
         const imgSrc = visibleImages[currentIndex].querySelector('img').src;
         lightboxImg.src = imgSrc;
     }
+
+    galleryItems.forEach((item, index) => {
+        item.addEventListener('click', () => {
+            visibleImages = Array.from(galleryItems).filter(i => i.style.display !== 'none');
