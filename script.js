@@ -27,3 +27,8 @@ const galleryItems = document.querySelectorAll('.gallery-item');
             });
         });
     });
+
+    // --- Lightbox Logic ---
+    function updateLightbox() {
+        // Get currently visible images based on filter
+        visibleImages = Array.from(galleryItems).filter(item => item.style.display !== 'none');
