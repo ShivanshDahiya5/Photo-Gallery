@@ -17,3 +17,7 @@ const galleryItems = document.querySelectorAll('.gallery-item');
             btn.classList.add('active');
 
             const filter = btn.getAttribute('data-filter');
+
+             galleryItems.forEach(item => {
+                if (filter === 'all' || item.classList.contains(filter)) {
+                    item.style.display = 'block';
