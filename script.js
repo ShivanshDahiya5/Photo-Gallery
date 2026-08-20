@@ -44,3 +44,7 @@ const galleryItems = document.querySelectorAll('.gallery-item');
             lightbox.style.display = 'flex';
         });
     });
+
+    // Navigation
+    nextBtn.addEventListener('click', (e) => {
+        e.stopPropagation()
